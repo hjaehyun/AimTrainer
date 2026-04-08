@@ -1,1 +1,1 @@
-# AimTraniner
+# AimTrainer
